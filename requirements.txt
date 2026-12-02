@@ -1,0 +1,7 @@
+piper-tts==1.8.0
+rapidocr==3.10.0
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+Pillow==13.0.0
+imageio-ffmpeg==0.8.2
+numpy==2.5.5

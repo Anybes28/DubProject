@@ -1,0 +1,49 @@
+# Environments / generated Python metadata
+.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+# Downloaded code and weights
+/vendor/
+/models/
+*.onnx
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.gguf
+# Personal working state; cast.json is source data
+/data/*
+!/data/cast.json
+*.dub.json
+.env
+.env.*
+!.env.example
+# Media, datasets, diagnostics
+/workspace/
+/exports/
+/outputs/
+/recordings/
+/datasets/
+/validation*/
+*.log
+*.wav
+*.mp3
+*.flac
+*.mp4
+*.mkv
+*.webm
+*.avi
+*.srt
+*.vtt
+!tests/fixtures/*.srt
+# Editor / OS
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store

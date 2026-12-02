@@ -1,0 +1,8 @@
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+soundfile==0.13.1
+sherpa-onnx==2.0.3
+scipy==1.18.1
+onnxruntime==1.32.0
+numpy>=1.26,<3
+huggingface-hub>=0.26,<2

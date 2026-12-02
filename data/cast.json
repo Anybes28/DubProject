@@ -1,0 +1,916 @@
+{
+  "source": "F:\\Programs\\OvervoiceGTA6\\cast_voice_presets.json",
+  "characters": [
+    {
+      "name": "Джейсон",
+      "gender": "male",
+      "aliases": [
+        "Джейсон Дюваль",
+        "Джейсон Дювал"
+      ],
+      "description": "спокойный, чуть хрипловатый баритон с лёгким южным акцентом, звучит сдержанно и рассудительно.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-джейсон"
+    },
+    {
+      "name": "Лусия",
+      "gender": "female",
+      "aliases": [
+        "Лусия Каминос",
+        "Люсия Каминос"
+      ],
+      "description": "уверенный, твёрдый и энергичный голос среднего тембра с едва уловимым латиноамериканским акцентом.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-лусия"
+    },
+    {
+      "name": "Брайан",
+      "gender": "male",
+      "aliases": [
+        "Брайан Хедер"
+      ],
+      "description": "характерный, слегка скрипучий и ворчливый голос пожилого человека с живой интонацией опытного дельца.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-брайан"
+    },
+    {
+      "name": "Лори",
+      "gender": "female",
+      "aliases": [
+        "Лори Хедер"
+      ],
+      "description": "зрелый, резковатый и прокуренный женский голос с саркастичными нотками.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-лори"
+    },
+    {
+      "name": "Кэл",
+      "gender": "male",
+      "aliases": [
+        "Кэл Хэмптон"
+      ],
+      "description": "громкий, суетливый и экспрессивный голос с комедийной подачей и быстрым темпом речи.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-кэл"
+    },
+    {
+      "name": "Рауль",
+      "gender": "male",
+      "aliases": [
+        "Рауль Баутиста"
+      ],
+      "description": "низкий, властный и размеренный баритон с выраженным испаноязычным акцентом.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-рауль"
+    },
+    {
+      "name": "Буби",
+      "gender": "male",
+      "aliases": [
+        "Буби Айк",
+        "Бубби Айк"
+      ],
+      "description": "густой, расслабленный и авторитетный баритон с уличным сленгом Вайс-Сити.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-буби"
+    },
+    {
+      "name": "ДреКуан",
+      "gender": "male",
+      "aliases": [
+        "Дрекуан Прист",
+        "Дре'Куан Прист",
+        "Дре’Куан Прист"
+      ],
+      "description": "ритмичный, амбициозный и напористый молодой голос музыкального продюсера.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-дрекуан"
+    },
+    {
+      "name": "Бэй-Люкс",
+      "gender": "female",
+      "aliases": [],
+      "description": "яркий, дерзкий и звонкий голос с ритмичной рэп-интонацией и флёром соцсетей.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-бэй-люкс"
+    },
+    {
+      "name": "Рокси",
+      "gender": "female",
+      "aliases": [
+        "Рокси Рашад"
+      ],
+      "description": "высокий, эмоциональный и напористый голос с характерным акцентом Флориды.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-рокси"
+    },
+    {
+      "name": "Вики",
+      "gender": "female",
+      "aliases": [],
+      "description": "надтреснутый, резкий и немного истеричный голос с характерной хрипотцой.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-вики"
+    },
+    {
+      "name": "Данк",
+      "gender": "male",
+      "aliases": [],
+      "description": "грубоватый, громкий и простодушный мужской голос.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-данк"
+    },
+    {
+      "name": "Мо",
+      "gender": "male",
+      "aliases": [
+        "Мозес Уоткинс",
+        "Моузес Уоткинс",
+        "Мо Уоткинс"
+      ],
+      "description": "глубокий, спокойный и вкрадчивый голос среднего тембра.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-мо"
+    },
+    {
+      "name": "Уайман",
+      "gender": "male",
+      "aliases": [],
+      "description": "сухой, сдержанный и немного напряжённый голос.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-уайман"
+    },
+    {
+      "name": "Капитан Мендес",
+      "gender": "male",
+      "aliases": [
+        "Альдо Мендес",
+        "Альдо Мэндес",
+        "Капитан Альдо Мендес"
+      ],
+      "description": "жёсткий, командный и хриплый голос офицера полиции.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-капитан-мендес"
+    },
+    {
+      "name": "Андрес",
+      "gender": "male",
+      "aliases": [
+        "Андрес де Леон"
+      ],
+      "description": "испаноязычный мужской тембр с уличными интонациями.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-андрес"
+    },
+    {
+      "name": "Петра",
+      "gender": "female",
+      "aliases": [
+        "Петра Наварро"
+      ],
+      "description": "уверенный, резкий женский голос с лёгким акцентом.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-петра"
+    },
+    {
+      "name": "Арнольд",
+      "gender": "male",
+      "aliases": [],
+      "description": "мягкий, интеллигентный и слегка манерный голос среднего регистра.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-арнольд"
+    },
+    {
+      "name": "Бенедикт",
+      "gender": "male",
+      "aliases": [
+        "Бенедикт Хэлифакс",
+        "Бенедикт Галифакс"
+      ],
+      "description": "чёткий, высокомерный голос с лёгким британским или аристократическим оттенком.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-бенедикт"
+    },
+    {
+      "name": "Билли",
+      "gender": "male",
+      "aliases": [],
+      "description": "молодой, нервный и порывистый голос.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-билли"
+    },
+    {
+      "name": "Брет",
+      "gender": "male",
+      "aliases": [
+        "Брет Фогель",
+        "Брет Фогел"
+      ],
+      "description": "ровный, деловой мужской тембр без сильных эмоций.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-брет"
+    },
+    {
+      "name": "Винни",
+      "gender": "male",
+      "aliases": [
+        "Винни Капсик"
+      ],
+      "description": "классический хрипловатый голос итало-американского типажа с уличной интонацией.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-винни"
+    },
+    {
+      "name": "Джорджо",
+      "gender": "male",
+      "aliases": [
+        "Джорджо Галло"
+      ],
+      "description": "низкий, возрастной голос с заметным итальянским акцентом и театральной подачей.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-джорджо"
+    },
+    {
+      "name": "Джоуи",
+      "gender": "male",
+      "aliases": [],
+      "description": "энергичный, грубоватый голос среднего тембра.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-джоуи"
+    },
+    {
+      "name": "Док Билл",
+      "gender": "male",
+      "aliases": [],
+      "description": "бархатный, размеренный и немного циничный баритон.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-док-билл"
+    },
+    {
+      "name": "Донни",
+      "gender": "male",
+      "aliases": [],
+      "description": "гнусавый, тягучий южный акцент «реднека» из глубинки Леониды.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-донни"
+    },
+    {
+      "name": "Карим",
+      "gender": "male",
+      "aliases": [],
+      "description": "быстрый, напористый и эмоциональный мужской голос.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-карим"
+    },
+    {
+      "name": "Кэт",
+      "gender": "female",
+      "aliases": [
+        "Катерина Росселли",
+        "Кэт Росселли"
+      ],
+      "description": "низкий, чувственный и слегка отстранённый женский голос.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-кэт"
+    },
+    {
+      "name": "Кентон",
+      "gender": "male",
+      "aliases": [
+        "Кентон Рис"
+      ],
+      "description": "мелодичный, певучий и жизнерадостный голос с карибским акцентом.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-кентон"
+    },
+    {
+      "name": "Кирк",
+      "gender": "male",
+      "aliases": [],
+      "description": "грубый, тяжёлый баритон.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-кирк"
+    },
+    {
+      "name": "Корделл",
+      "gender": "male",
+      "aliases": [
+        "Корделл Грант"
+      ],
+      "description": "очень низкий, мощный и дисциплинированный баритон.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-корделл"
+    },
+    {
+      "name": "Кайл",
+      "gender": "male",
+      "aliases": [],
+      "description": "лёгкий, расслабленный голос молодого парня с пляжным сленгом.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-кайл"
+    },
+    {
+      "name": "Линда",
+      "gender": "female",
+      "aliases": [],
+      "description": "зрелый, властный и немного холодный женский голос.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-линда"
+    },
+    {
+      "name": "Мануэль",
+      "gender": "male",
+      "aliases": [],
+      "description": "тёплый, хрипловатый мужской голос с кубинским акцентом.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-мануэль"
+    },
+    {
+      "name": "Маттиа",
+      "gender": "male",
+      "aliases": [
+        "Маттиа Тауро"
+      ],
+      "description": "экспрессивный, темпераментный голос с итальянским акцентом.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-маттиа"
+    },
+    {
+      "name": "Миа",
+      "gender": "female",
+      "aliases": [
+        "Миа Каминос"
+      ],
+      "description": "тёплый, выразительный и мелодичный голос с пуэрто-риканским акцентом.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-миа"
+    },
+    {
+      "name": "Мэнди",
+      "gender": "female",
+      "aliases": [],
+      "description": "звонкий, кокетливый и быстрый голос молодой девушки.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-мэнди"
+    },
+    {
+      "name": "Нейт",
+      "gender": "male",
+      "aliases": [
+        "Нейтан Бозер",
+        "Нейт Бозер",
+        "Нэйт Бозер"
+      ],
+      "description": "чуть гнусавый, саркастичный и невротичный голос комика.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-нейт"
+    },
+    {
+      "name": "Нико",
+      "gender": "male",
+      "aliases": [],
+      "description": "тяжёлый, хриплый и меланхоличный баритон с восточноевропейским акцентом.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-нико"
+    },
+    {
+      "name": "Николь",
+      "gender": "female",
+      "aliases": [
+        "Николь Парк"
+      ],
+      "description": "чистый, уверенный и современный женский голос.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-николь"
+    },
+    {
+      "name": "Папа Одасити",
+      "gender": "male",
+      "aliases": [],
+      "description": "громкий, хриплый и пафосный голос уличного проповедника или шоумена.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-папа-одасити"
+    },
+    {
+      "name": "Пит",
+      "gender": "male",
+      "aliases": [],
+      "description": "спокойный, хладнокровный и чуть усталый голос пилота.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-пит"
+    },
+    {
+      "name": "Рафа",
+      "gender": "male",
+      "aliases": [
+        "Рафа де Леон Наварро",
+        "Рафа де Леон"
+      ],
+      "description": "молодой, живой голос с латиноамериканским акцентом.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-рафа"
+    },
+    {
+      "name": "Роузбад",
+      "gender": "female",
+      "aliases": [],
+      "description": "мягкий, высокий и немного наивный женский голос.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-роузбад"
+    },
+    {
+      "name": "Рэнди",
+      "gender": "male",
+      "aliases": [
+        "Рэнди Козлов"
+      ],
+      "description": "резкий, грубоватый голос с лёгким славянским оттенком.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-рэнди"
+    },
+    {
+      "name": "Сантино",
+      "gender": "male",
+      "aliases": [],
+      "description": "уверенный, плавный голос среднего регистра с испанским акцентом.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-сантино"
+    },
+    {
+      "name": "Тайрон",
+      "gender": "male",
+      "aliases": [
+        "Тайрон Руссо"
+      ],
+      "description": "бодрый, напористый мужской голос.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-тайрон"
+    },
+    {
+      "name": "Томас",
+      "gender": "male",
+      "aliases": [],
+      "description": "спокойный, возрастной мужской голос с латиноамериканскими нотками.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-томас"
+    },
+    {
+      "name": "Фелипе",
+      "gender": "male",
+      "aliases": [],
+      "description": "темпераментный, громкий голос с кубинским акцентом.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-фелипе"
+    },
+    {
+      "name": "Франсиско",
+      "gender": "male",
+      "aliases": [
+        "Франсиско Делгадо",
+        "Сиско Делгадо"
+      ],
+      "description": "твёрдый, серьёзный баритон с испанским акцентом.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-франсиско"
+    },
+    {
+      "name": "Фрэнки",
+      "gender": "male",
+      "aliases": [
+        "Фрэнки Делайт"
+      ],
+      "description": "яркий, артистичный и подвижный тенор.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-фрэнки"
+    },
+    {
+      "name": "Шайна",
+      "gender": "female",
+      "aliases": [],
+      "description": "звонкий, резковатый и уверенный женский голос.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-шайна"
+    },
+    {
+      "name": "Ширли",
+      "gender": "female",
+      "aliases": [
+        "Ширли Бейкер"
+      ],
+      "description": "сильный, поставленный и эмоциональный голос зрелой женщины.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-ширли"
+    },
+    {
+      "name": "Эвелин",
+      "gender": "female",
+      "aliases": [
+        "Эвелин Эндрюс"
+      ],
+      "description": "сдержанный, вежливый, но чуть надменный женский голос.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-эвелин"
+    },
+    {
+      "name": "Эдди",
+      "gender": "male",
+      "aliases": [],
+      "description": "быстрый, нервный уличный голос.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-эдди"
+    },
+    {
+      "name": "Эйб",
+      "gender": "male",
+      "aliases": [],
+      "description": "лёгкий, ироничный и немного суетливый голос.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-эйб"
+    },
+    {
+      "name": "Энди",
+      "gender": "female",
+      "aliases": [],
+      "description": "чёткий, энергичный и современный женский голос.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-энди"
+    },
+    {
+      "name": "Яго",
+      "gender": "male",
+      "aliases": [
+        "Яго Хименес"
+      ],
+      "description": "глубокий, спокойный голос с латиноамериканским акцентом.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-яго"
+    },
+    {
+      "name": "Ясмани",
+      "gender": "male",
+      "aliases": [
+        "Ясмани Кабрера"
+      ],
+      "description": "выразительный, тёплый голос с карибско-испанской интонацией.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-ясмани"
+    },
+    {
+      "name": "Арло",
+      "gender": "male",
+      "aliases": [],
+      "description": "грубый, низкий и агрессивный рычащий бас бойца.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-арло"
+    },
+    {
+      "name": "Бриттни",
+      "gender": "female",
+      "aliases": [],
+      "description": "яркий, эмоциональный и звонкий женский голос.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-бриттни"
+    },
+    {
+      "name": "Вакс",
+      "gender": "male",
+      "aliases": [],
+      "description": "расслабленный, неторопливый и низкий голос битмейкера.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-вакс"
+    },
+    {
+      "name": "Джимми",
+      "gender": "male",
+      "aliases": [
+        "Джимми де Санта"
+      ],
+      "description": "гнусавый, инфантильный и раздражённый голос.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-джимми"
+    },
+    {
+      "name": "Донателло",
+      "gender": "male",
+      "aliases": [
+        "Донателло Ламбрини"
+      ],
+      "description": "живой, экспрессивный тенор.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-донателло"
+    },
+    {
+      "name": "Изабелла",
+      "gender": "female",
+      "aliases": [
+        "Изабелла Брейди"
+      ],
+      "description": "мягкий, чистый женский голос с лёгким европейским акцентом.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-изабелла"
+    },
+    {
+      "name": "Митико",
+      "gender": "male",
+      "aliases": [],
+      "description": "низкий, ленивый и тягучий голос с пуэрто-риканским акцентом.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-митико"
+    },
+    {
+      "name": "Офицер Джексон",
+      "gender": "female",
+      "aliases": [],
+      "description": "строгий, громкий и властный голос сотрудницы полиции.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-офицер-джексон"
+    },
+    {
+      "name": "Рокки",
+      "gender": "male",
+      "aliases": [
+        "Рокки Чавес"
+      ],
+      "description": "чёткий, быстрый и энергичный голос.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-рокки"
+    },
+    {
+      "name": "Сенатор Фуэнтес",
+      "gender": "female",
+      "aliases": [
+        "Камила Фуэнтес",
+        "Сенатор Камила Фуэнтес"
+      ],
+      "description": "поставленный, убедительный и дипломатичный голос политика.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-сенатор-фуэнтес"
+    },
+    {
+      "name": "Сержант Галеки",
+      "gender": "male",
+      "aliases": [
+        "Пит Галеки",
+        "Сержант Пит Галеки"
+      ],
+      "description": "жёсткий, отрывистый и командирский баритон.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-сержант-галеки"
+    },
+    {
+      "name": "Голосовая почта",
+      "gender": "female",
+      "aliases": [],
+      "description": "Нейтральный женский голос автоответчика: ровная подача, спокойный темп, чёткая дикция.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-голосовая-почта"
+    },
+    {
+      "name": "Пегги",
+      "gender": "female",
+      "aliases": [],
+      "description": "резкий, визгливый и возмущённый возрастной голос с театральной эмоциональностью.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-пегги"
+    },
+    {
+      "name": "Алван",
+      "gender": "male",
+      "aliases": [],
+      "description": "спокойный, рассудительный и чуть усталый баритон мужчины средних лет.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-алван"
+    },
+    {
+      "name": "Андре",
+      "gender": "male",
+      "aliases": [],
+      "description": "громкий, суетливый и комедийный голос с быстрой эмоциональной подачей.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-андре"
+    },
+    {
+      "name": "Бианка",
+      "gender": "female",
+      "aliases": [],
+      "description": "мелодичный, тёплый женский голос с лёгким латиноамериканским оттенком.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-бианка"
+    },
+    {
+      "name": "Бодега",
+      "gender": "male",
+      "aliases": [],
+      "description": "ритмичный, густой и раскатистый голос клубного диджея с уличными интонациями.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-бодега"
+    },
+    {
+      "name": "Буш",
+      "gender": "male",
+      "aliases": [],
+      "description": "грубый, низкий и хрипловатый уличный тембр.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-буш"
+    },
+    {
+      "name": "Вайпертек-100",
+      "gender": "male",
+      "aliases": [
+        "Вайпертек 100",
+        "Вайпертек100"
+      ],
+      "description": "бодрый, гиковский и немного манерный голос техноблогера.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-вайпертек-100"
+    },
+    {
+      "name": "Гил",
+      "gender": "male",
+      "aliases": [],
+      "description": "сухой, саркастичный и невротичный голос стендап-комика.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-гил"
+    },
+    {
+      "name": "Джадд",
+      "gender": "male",
+      "aliases": [],
+      "description": "тяжёлый, грубоватый мужской голос с южным оттенком.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-джадд"
+    },
+    {
+      "name": "Джеки",
+      "gender": "female",
+      "aliases": [],
+      "description": "звонкий, уверенный и колкий голос молодой женщины.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-джеки"
+    },
+    {
+      "name": "Додо Джефф",
+      "gender": "male",
+      "aliases": [],
+      "description": "расслабленный, слегка гнусавый и простодушный голос чудака-энтузиаста.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-додо-джефф"
+    },
+    {
+      "name": "Зария",
+      "gender": "female",
+      "aliases": [
+        "Ри Ри",
+        "Ри-Ри",
+        "Зария Ри Ри"
+      ],
+      "description": "яркий, дерзкий и эмоциональный молодой голос с уличными интонациями.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-зария"
+    },
+    {
+      "name": "Зик",
+      "gender": "male",
+      "aliases": [],
+      "description": "хриплый, напряжённый и живой голос среднего регистра.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-зик"
+    },
+    {
+      "name": "Каллен",
+      "gender": "male",
+      "aliases": [],
+      "description": "лёгкий, ироничный и немного неуверенный голос молодого парня.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-каллен"
+    },
+    {
+      "name": "Камал",
+      "gender": "male",
+      "aliases": [],
+      "description": "ровный, деловой мужской тембр с лёгким акцентом.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-камал"
+    },
+    {
+      "name": "Марсель",
+      "gender": "male",
+      "aliases": [],
+      "description": "глубокий, спокойный и вкрадчивый баритон.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-марсель"
+    },
+    {
+      "name": "Меган",
+      "gender": "female",
+      "aliases": [],
+      "description": "экспрессивный, громкий и самоуверенный женский голос.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-меган"
+    },
+    {
+      "name": "Найиб",
+      "gender": "male",
+      "aliases": [],
+      "description": "чёткий, напористый мужской голос со средиземноморскими нотками.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-найиб"
+    },
+    {
+      "name": "Офицер Уолш",
+      "gender": "male",
+      "aliases": [],
+      "description": "строгий, казённый и раздражённый голос инспектора по УДО.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-офицер-уолш"
+    },
+    {
+      "name": "Перси",
+      "gender": "male",
+      "aliases": [],
+      "description": "мягкий и немного суетливый мужской голос.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-перси"
+    },
+    {
+      "name": "Пайнэпплс",
+      "gender": "male",
+      "aliases": [
+        "Пайнэплс",
+        "Пайнепплс"
+      ],
+      "description": "яркий, артистичный и возрастной голос с карибским оттенком.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-пайнэпплс"
+    },
+    {
+      "name": "Ройс",
+      "gender": "male",
+      "aliases": [],
+      "description": "низкий, солидный и властный баритон зрелого мужчины.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-ройс"
+    },
+    {
+      "name": "Спарки",
+      "gender": "male",
+      "aliases": [],
+      "description": "энергичный, резкий и эксцентричный голос.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-спарки"
+    },
+    {
+      "name": "Стиви Джей",
+      "gender": "male",
+      "aliases": [],
+      "description": "хрипловатый, расслабленный и харизматичный голос радиоведущего.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-стиви-джей"
+    },
+    {
+      "name": "Сэм",
+      "gender": "female",
+      "aliases": [],
+      "description": "естественный, сдержанный и немного усталый женский голос.",
+      "piper_voice": "ru_RU-irina-medium",
+      "f5_profile": "gta6-сэм"
+    },
+    {
+      "name": "Тип Доллаз",
+      "gender": "male",
+      "aliases": [],
+      "description": "ритмичный, расслабленный голос уличного рэпера.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-тип-доллаз"
+    },
+    {
+      "name": "Эрнесто",
+      "gender": "male",
+      "aliases": [],
+      "description": "зрелый, твёрдый баритон с испаноязычным оттенком.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-эрнесто"
+    },
+    {
+      "name": "И-Джей",
+      "gender": "male",
+      "aliases": [
+        "И Джей",
+        "ИДжей",
+        "EJ",
+        "ЕJ"
+      ],
+      "description": "молодой, живой и разговорчивый мужской тембр.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-и-джей"
+    },
+    {
+      "name": "Диктор",
+      "gender": "male",
+      "aliases": [],
+      "description": "Отдельный низкий, резонансный голос рассказчика: спокойная уверенная подача, лёгкая зернистость, отчётливая артикуляция без растягивания слов.",
+      "piper_voice": "ru_RU-denis-medium",
+      "f5_profile": "gta6-диктор"
+    }
+  ]
+}
